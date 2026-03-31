@@ -19,7 +19,7 @@ An interactive AI-powered tutor built using **Gradio** with **MCP (Model Context
 .
 ├── app.py              # Main application file
 ├── README.md           # Project documentation
-└── requirements.txt    # Dependencies
+
 ```
 
 ---
@@ -107,8 +107,8 @@ if __name__ == "__main__":
 After running:
 
 * UI: http://localhost:7860
-* MCP Manifest: http://localhost:7860/mcp/manifest.json
-* MCP Action Endpoint: http://localhost:7860/mcp/action
+* MCP Manifest: http://localhost:7860/mcp/schema
+
 
 ---
 
@@ -145,13 +145,7 @@ Standardizes how LLMs interact with external tools:
 
 ---
 
-## 📦 Requirements
 
-```bash
-pip install gradio
-```
-
----
 
 ## 👨‍💻 Author
 
